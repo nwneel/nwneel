@@ -21,12 +21,6 @@ Today, I’m seeking a software engineering role—ideally in healthcare or heal
 
 ### 🛠️ What I Do
 
-**🤖 AI/ML Solutions**
-- Custom AI agents with LangChain, LlamaIndex & Transformers
-- RAG implementations with vector databases
-- Fine-tuning & deploying LLMs (GPT-4o, Claude 3.5, Llama 3, Mistral)
-- End-to-end ML pipelines from data to production
-
 **💻 Full-Stack Development**
 - Backend systems with Express.js & Node.js
 - Modern frontends with React, Next.js & TypeScript
@@ -40,8 +34,6 @@ Student Software Engineer
 TripleTen · Internship
 
 Jul 2025 - Nov 2026 · 1 yr 5 mos
-
-Remote
 
 •Online tech education platform and coding bootcamp that offers career-focused training.
 •Program dynamic and interactive webpages using JavaScript.
