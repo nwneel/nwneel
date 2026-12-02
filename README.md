@@ -32,11 +32,10 @@ Today, I’m seeking a software engineering role—ideally in healthcare or heal
 Student Software Engineer
 TripleTen · Internship
 Jul 2025 - Nov 2026 · 1 yr 5 mos
-•Online tech education platform and coding bootcamp that offers career-focused training.
-•Program dynamic and interactive webpages using JavaScript.
-•Develop and maintain web pages using clean, efficient HTML and CSS code.
-•Optimize website appearance for various devices, screen sizes, and browsers (cross-browser compatibility).
-•Use GitHub to store, share, and collaborate with other developers on code.
+- Online tech education platform and coding bootcamp that offers career-focused training.
+- Develop and maintain web pages using clean, efficient HTML and CSS code.
+- Optimize website appearance for various devices, screen sizes, and browsers (cross-browser compatibility).
+- Use GitHub to store, share, and collaborate with other developers on code.
 
 
 ### 💻 Tech Stack
