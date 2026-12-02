@@ -1,20 +1,22 @@
 <h1 align="center">Hi 👋, I'm Nathan Neel</h1>
-<h3 align="center">Senior Software Engineer | AI/ML Architect | Generative AI Specialist</h3>
+<h3 align="center">Software Engineer | Specializes in CSS, GitHub, HTML, JSX, JavaScript, and React. | Design and build systems that can scale seamlessly with increasing demand whether its a web application, mobile app, or backend system.</h3>
 
-<p align="center">
-  Building innovative AI/ML solutions and robust full-stack applications that drive real business value.
-</p>
 
 ---
 
 ### 🚀 About Me
 
-- 🤖 I specialize in **AI/ML development**, **Generative AI**, and **full-stack engineering**
-- 🔭 Currently working as a **Senior AI/ML Engineer**, building intelligent agentic systems
-- 🌱 Continuously exploring **LLMs, RAG pipelines, and agentic frameworks** (LangGraph, AutoGen)
-- 💡 I combine technical excellence with business understanding to deliver solutions that exceed expectations
-- 📫 Reach me at **nwneel@hotmail.com**
+I am an enthusiastic, self-motivated, loyal, responsible, and hard working person. I am an experienced team worker and adaptable to challenging situations. I am able to work well both in a team environment as well as using my own initiative. In addition, I am able to work well under pressure and adhere to strict deadlines.
 
+With a passion for healthcare and helping others, I envision a career centered on making a meaningful impact in a technology field.
+
+My professional journey began in healthcare, where I saw firsthand how systems, data, and workflows directly affect patient outcomes. While helping patients was rewarding, I became increasingly curious about the technology behind the scenes. That curiosity ultimately led me to software engineering, where I could combine my healthcare background with problem-solving and creativity to build impactful solutions.
+
+To make that transition, I am currently enrolled in the TripleTen Software Engineering program, gaining hands-on experience with JavaScript, GitHub, HTML, and CSS. Through real-world projects, I built responsive front-end interfaces and robust back-end systems, focusing on usability, performance, and security. I enjoy breaking down complex problems, collaborating with teammates, and turning ideas into clean, functional code.
+
+Today, I’m seeking a software engineering role—ideally in healthcare or health-tech—where I can help modernize systems, streamline processes, and contribute to products that genuinely improve lives. I bring a unique blend of technical skills, domain knowledge, empathy, and resilience**, along with strong communication, adaptability, and a continuous-learning mindset.
+
+📫 Feel free to connect with me here on LinkedIn (https://www.linkedin.com/in/nathan-neel/) or reach out via email at nwneel@hotmail.com. I’m excited to explore opportunities where technology and purpose intersect.
 ---
 
 ### 🛠️ What I Do
@@ -26,44 +28,36 @@
 - End-to-end ML pipelines from data to production
 
 **💻 Full-Stack Development**
-- Backend systems with Python, Django & Node.js
+- Backend systems with Express.js & Node.js
 - Modern frontends with React, Next.js & TypeScript
 - RESTful API design and database architecture
 
-**🏢 Enterprise & Cloud**
-- Scalable, high-performance architecture
-- Cloud infrastructure on AWS, Azure & GCP
-- DevOps, CI/CD, Docker & Kubernetes
-
----
 
 ### 🌟 Highlighted Work
 
-- 🏥 **Healthcare AI Assistant** — Clinical documentation tool that cut physician documentation time by **45%** (LangChain + GPT-4, HIPAA-compliant)
-- ⚙️ **Predictive Maintenance System** — Forecasted equipment failures 72 hours out with **88% accuracy**, saving **$2.3M** annually
-- 📊 **Sentiment Analysis Engine** — Processed 50K+ reviews daily at **92% accuracy** using fine-tuned BERT models
-- 🎓 **E-Learning Platform** — Scaled to **20,000+ users** with 99.9% uptime (Django, React, PostgreSQL)
+Student Software Engineer
 
+TripleTen · Internship
+
+Jul 2025 - Nov 2026 · 1 yr 5 mos
+
+Remote
+
+•Online tech education platform and coding bootcamp that offers career-focused training.
+•Program dynamic and interactive webpages using JavaScript.
+•Develop and maintain web pages using clean, efficient HTML and CSS code.
+•Optimize website appearance for various devices, screen sizes, and browsers (cross-browser compatibility).
+•Use GitHub to store, share, and collaborate with other developers on code.
 ---
 
 ### 💻 Tech Stack
 
 <p align="left">
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pytorch/pytorch-original.svg" alt="pytorch" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/tensorflow/tensorflow-original.svg" alt="tensorflow" width="40" height="40"/>
+ 
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="react" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="nextjs" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/django/django-plain.svg" alt="django" width="40" height="40"/>
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="nodejs" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="postgresql" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/azure/azure-original.svg" alt="azure" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/googlecloud/googlecloud-original.svg" alt="gcp" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="docker" width="40" height="40"/>
-  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kubernetes/kubernetes-plain.svg" alt="kubernetes" width="40" height="40"/>
 </p>
 
 ---
